@@ -1,0 +1,10 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>Football With Fcee Watchalong Voices</title>
+<style>body{font-family:sans-serif;background:#111;color:#fff;padding:24px}button{display:block;width:100%;padding:18px;margin:10px 0;font-size:20px;border-radius:10px;border:0;background:#c8102e;color:#fff;cursor:pointer}audio{width:100%}</style></head>
+<body><h1>Man United v Sunderland — Watchalong Voices</h1>
+<p>Tap a segment. It plays in this browser tab so OBS Desktop Audio carries it live.</p>
+<audio id="p" controls></audio>
+<script>
+const segs=[["01 Opening","01-opening.mp3"],["02 Team News","02-team-news.mp3"],["03 Half-Time","03-half-time.mp3"],["04 Second Half","04-second-half.mp3"],["05 Goal Alert","05-goal-alert.mp3"],["06 Full-Time","06-full-time.mp3"]];
+const p=document.getElementById('p');
+segs.forEach(([label,file])=>{const b=document.createElement('button');b.textContent='▶ '+label;b.onclick=()=>{p.src=file;p.volume=1;p.play();};document.body.appendChild(b);});
+</script></body></html>

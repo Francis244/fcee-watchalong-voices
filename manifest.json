@@ -1,0 +1,68 @@
+{
+  "01-opening": {
+    "file": "/home/hatch/workspace/watchalong-2026-12-30/segments/01-opening.mp3",
+    "duration_s": 35.3,
+    "size": 566061,
+    "lines": [
+      "Emmanuel: Good evening and welcome to Football With Fcee! Manchester United against Sunderland, live watchalong from Old Trafford. Kick-off is eight thirty tonight.",
+      "Francis: I am ready! United, no excuse tonight. Back-to-back wins, that is the target.",
+      "Charles: Calm down, Francis. Sunderland will fight for everything. United must take their chances early.",
+      "Precious: And do not worry, Arsenal fans. We will bring you every score update from Fulham against Arsenal. Drop your score prediction in the chat!"
+    ]
+  },
+  "02-team-news": {
+    "file": "/home/hatch/workspace/watchalong-2026-12-30/segments/02-team-news.mp3",
+    "duration_s": 39.2,
+    "size": 627885,
+    "lines": [
+      "Emmanuel: Team news time. For Manchester United, Leny Yoro, Carlos Baleba, Manuel Ugarte and Benjamin Sesko are out injured. Matheus Cunha is a doubt with illness and a small injury, and Lisandro Martinez is back in training.",
+      "Charles: Bruno Fernandes is the man to watch in midfield, but he is one yellow card away from a suspension. He must be careful tonight.",
+      "Precious: For Sunderland, captain Granit Xhaka and Brian Brobbey are injured, and Nilson Angulo is suspended. Wilson Isidor is expected to lead the line.",
+      "Francis: Sunderland are missing big players. United, attack them from the first minute!"
+    ]
+  },
+  "03-half-time": {
+    "file": "/home/hatch/workspace/watchalong-2026-12-30/segments/03-half-time.mp3",
+    "duration_s": 28.8,
+    "size": 461997,
+    "lines": [
+      "Emmanuel: Half-time at Old Trafford. Manchester United against Sunderland. Stay with us, we are breaking down the first half now.",
+      "Charles: The big question: who controlled the midfield? Bruno Fernandes and the tempo will decide this second half.",
+      "Francis: United must come out faster after the break. No slow start, please!",
+      "Precious: We will also update you on Fulham against Arsenal, and the other Premier League scores. Keep your comments coming!"
+    ]
+  },
+  "04-second-half": {
+    "file": "/home/hatch/workspace/watchalong-2026-12-30/segments/04-second-half.mp3",
+    "duration_s": 24.9,
+    "size": 399021,
+    "lines": [
+      "Emmanuel: We are back for the second half. Manchester United against Sunderland, everything still to play for.",
+      "Francis: Come on United! Press them, attack them, finish this game!",
+      "Charles: Sunderland will sit deep and counter. United need patience and quality in the final pass.",
+      "Precious: Arsenal fans, stay close. The next goal in either game changes everything tonight."
+    ]
+  },
+  "05-goal-alert": {
+    "file": "/home/hatch/workspace/watchalong-2026-12-30/segments/05-goal-alert.mp3",
+    "duration_s": 28.2,
+    "size": 452781,
+    "lines": [
+      "Emmanuel: Goal! Goal at Old Trafford! Manchester United against Sunderland, the score has changed!",
+      "Francis: Yes! That is what we wanted! Football With Fcee, we told you!",
+      "Charles: Big moment in this game. Now the reaction matters. Can they protect it, or will we see another twist?",
+      "Precious: Drop your reaction in the chat right now! And stay with us for the Arsenal update from Fulham."
+    ]
+  },
+  "06-full-time": {
+    "file": "/home/hatch/workspace/watchalong-2026-12-30/segments/06-full-time.mp3",
+    "duration_s": 31.8,
+    "size": 509613,
+    "lines": [
+      "Emmanuel: Full-time at Old Trafford. Manchester United against Sunderland. Thank you for watching the live watchalong on Football With Fcee.",
+      "Charles: That is the final whistle. We will give you our honest verdict, the best player, and what it means for the table.",
+      "Francis: United fans, tell us in the chat: happy or angry tonight?",
+      "Precious: Do not go anywhere. Our daily recap is coming at nine thirty tonight with every score, including Fulham against Arsenal. Subscribe to Football With Fcee!"
+    ]
+  }
+}
